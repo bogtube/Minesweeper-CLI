@@ -10,43 +10,34 @@ Ein kommandozeilenbasiertes Minesweeper-Spiel in C++.
 
 ## Installation und Start
 
-1. **Quellcode herunterladen:**
-   Laden Sie die Projektdateien von der Webseite herunter und entpacken Sie diese (alternativ über `git clone` klonen).
+```bash
+git clone https://github.com/bogtube/Minesweeper-CLI.git
+cd Minesweeper-CLI
+mkdir build && cd build
+cmake ..
+make
+./minesweeper
+```
 
-2. **In das Projektverzeichnis wechseln:**
-   ```bash
-   cd Pfad/zum/Minesweeper/Code
+## Aufbau
 
-    Build-Verzeichnis erstellen und öffnen:
-    Bash
+Spiellogik und Anzeige sind getrennt:
 
-    mkdir build && cd build
+* `Code/Logik/`: Spielfeld, Minen verteilen, Nachbarminen zählen, Aktion beim Aufdecken
+* `Code/Optik/`: Ausgabe des Spielfelds im Terminal
+* `Code/main.cpp`: Eingabe und Spielschleife
 
-    Projekt konfigurieren:
-    Bash
-
-    cmake ..
-
-    Kompilieren:
-    Bash
-
-    make
-
-    Spiel ausführen:
-    Bash
-
-    ./minesweeper
-
+## Spielen
 
 Nach dem Start des Programms werden Sie gebeten, die Parameter für das Spielfeld (Höhe, Breite) sowie den Schwierigkeitsgrad (in Prozent) einzugeben.
-Steuerung
+### Steuerung
 
 <img width="1013" height="543" alt="image" src="https://github.com/user-attachments/assets/c7da63fa-397d-4331-a1df-5a3db72fb680" />
 
 Die Eingabe der Züge erfolgt über die Tastatur nach folgendem Format:
 [Aktion] [X-Koordinate (Spalte)] [Y-Koordinate (Zeile)]
 
-Spielziel:
+### Spielziel
 Das Spiel ist gewonnen, wenn alle Felder, die keine Minen enthalten, aufgedeckt wurden. Das Spiel ist verloren, sobald ein Feld mit einer Mine aufgedeckt wird.
    
 
