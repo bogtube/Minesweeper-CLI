@@ -1,5 +1,8 @@
 # Minesweeper für's Terminal: 
 Ein kommandozeilenbasiertes Minesweeper-Spiel in C++.
+
+![Eine ganze Partie vom ersten Feld bis zum Sieg](docs/partie.gif)
+
 <img width="1026" height="376" alt="image" src="https://github.com/user-attachments/assets/7c481bfc-d974-4d6e-bac6-d2ec15415116" />
 
 ## Voraussetzungen
